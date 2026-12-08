@@ -74,7 +74,7 @@ Run formatting, Clippy, tests, and a quick CLI smoke check:
 cargo fmt
 cargo clippy --all-targets
 cargo test
-cargo run -- route:list
+laravel route:list
 ```
 
 Fix any remaining compilation errors, Clippy warnings, or failing tests caused by the upgrade until everything passes cleanly.
